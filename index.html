@@ -44,17 +44,23 @@ const picks=[
 [2011,2013,'Grade','Newer alternative','4.6',15000,15,1400,'Look for a standard bed. This V8 uses a timing chain. Check for leaks and make sure a rear-facing installation leaves enough front passenger space.'],
 [2016,2016,'Limited','Test-drive candidate','5.7',17000,14,1450,'Confirm the cab, bed length and drivetrain from the VIN. Check cam towers and water pump for leaks, ask about towing and try the seat with both adults up front.']
 ]
-const cl='https://www.craigslist.org/view/d/'
-const leads=[
-[2006,'Limited Double Cab','Elk Grove',9500,144185,0,3,'Sacramento','Listed clean','Owner reports new front tires, battery and lower ball joints and discloses a passenger-side scrape. Inspect the damage and request timing belt records.',cl+'elk-grove-2006-toyota-tundra-v8/1YoEBtuqUhhpjWi4EJ3TNz'],
-[2006,'Limited 2WD','Campbell',12800,105000,0,1,'Wider Bay','Listed clean','VIN listed and smog reportedly done. Confirm Double Cab and timing belt service.',cl+'campbell-2006-toyota-tundra-limited/dA5ZBQbj3UNfJqwBAi4tgR'],
-[2004,'Limited 4WD','Cupertino',12800,170000,0,3,'Wider Bay','Listed clean','Owner reports oil changes every 5k and timing belt and pump at 120k. Confirm cab and receipts.',cl+'cupertino-2004-toyota-tundra-limited/euPo5y4ZKp26jsYd2XhoVa'],
-[2006,'Limited Double Cab','Burlingame',13788,113000,1,0,'SF & Peninsula','Listed clean','Backup camera and tow equipment listed. Ask for service and towing history.',cl+'burlingame-2006-toyota-tundra-double/8k3NxWgtjtsHXeuBeFtw66'],
-[2006,'SR5','Sacramento',14448,135380,1,1,'Sacramento','AutoCheck reported clean','Multiple owners and no reported damage in summary. Verify rear seating and belt service.','https://www.cars.com/vehicledetail/62a7c309-5de6-4274-ae5f-ee4df034c73b/'],
-[2004,'SR5','Sacramento',8623,248888,1,1,'Sacramento','AutoCheck reported clean','Accident or damage reported despite a clean title. Request repair records and confirm cab.','https://www.cars.com/vehicledetail/90207122-540d-419e-aa1d-b6549e2d9dab/'],
-[2011,'Double Cab 4×4','San Francisco',18112,158026,1,0,'SF & Peninsula','Title unknown','Tow package listed. Request title history and inspect hitch wear.','https://www.autotrader.com/cars-for-sale/vehicle/799234852'],
-[2013,'Double Cab','San Jose',10975,169300,1,0,'Wider Bay','Listed clean','Verify the VIN, cab and dealer fees before visiting.',cl+'san-jose-2013-toyota-tundra-double/mELThAf18RG3WKx3rtRXGQ']
-]
+const cached={"checked":"2026-12-29","rows":[[2006,"Limited Double Cab","Elk Grove",9500,144185,0,3,"Sacramento","Listed clean","Owner reports new front tires, battery and lower ball joints and discloses a passenger-side scrape. Inspect the damage and request timing belt records.","https://www.craigslist.org/view/d/elk-grove-2006-toyota-tundra-v8/1YoEBtuqUhhpjWi4EJ3TNz","2WD"],[2006,"Limited 2WD","Campbell",12800,105000,0,1,"Wider Bay","Listed clean","VIN listed and smog reportedly done. Confirm Double Cab and timing belt service.","https://www.craigslist.org/view/d/campbell-2006-toyota-tundra-limited/dA5ZBQbj3UNfJqwBAi4tgR","2WD"],[2004,"Limited 4WD","Cupertino",12500,170000,0,3,"Wider Bay","Listed clean","Owner reports oil changes every 5k and timing belt and pump at 120k. Confirm cab and receipts.","https://www.craigslist.org/view/d/cupertino-2004-toyota-tundra-limited/rXCk2W9iNrzd1dSDFN9odA","4WD"],[2006,"Limited Double Cab","Burlingame",13788,113000,1,0,"SF & Peninsula","Listed clean","Backup camera and tow equipment listed. Ask for service and towing history.","https://www.craigslist.org/view/d/burlingame-2006-toyota-tundra-double/8k3NxWgtjtsHXeuBeFtw66","2WD"],[2011,"Double Cab 4×4","San Francisco",18112,158026,1,0,"SF & Peninsula","Title unknown","Tow package listed. Request title history and inspect hitch wear.","https://www.autotrader.com/cars-for-sale/vehicle/799234852","4WD"],[2013,"Double Cab","San Jose",10975,169300,1,0,"Wider Bay","Listed clean","Verify the VIN, cab and dealer fees before visiting.","https://www.craigslist.org/view/d/san-jose-2013-toyota-tundra-double-cab/mELThAf18RG3WKx3rtRXGQ","2WD"],[2013,"SR5 Double Cab","Santa Clara",16600,109000,0,3,"Wider Bay","Listed clean","Owner describes camping use, regular maintenance and a CARFAX available on request. Check service receipts.","https://www.craigslist.org/view/d/santa-clara-2013-toyota-tundra-4x4-v8/nk2Wd29wUcQbzCQTXQduJS","4WD"],[2013,"SR5","Union City",19700,64900,0,2,"Wider Bay","Listed clean","Original owner reports current service and passed smog. Verify cab and low mileage.","https://www.craigslist.org/view/d/union-city-2013-toyota-tundra-4x4-sr5/vMdv6rDWkAuogtkWNLKsTn","4WD"],[2016,"Limited","Cloverdale",18000,190000,0,0,"North Bay","Listed clean","White with tan leather. Ad lists both drivetrains. Confirm the cab and request a photo of the 4WD selector and VIN.","https://www.craigslist.org/view/d/cloverdale-2016-toyota-tundra-truck/hV3APGvGjrhcsaTPyEftv9","Unknown"],[2011,"Limited Double Cab","Sacramento",13900,185548,1,0,"Sacramento","Title unknown","Dealer lists a 5.7L V8. Check title history and test transfer case engagement.","https://www.craigslist.org/view/d/sacramento-2011-toyota-tundra-limited/nft646GcW93MKVALZorvU4","4WD"],[2016,"Limited Double Cab","Sacramento",17997,194740,1,0,"Sacramento","Listed clean","Ask about transfer case and differential maintenance, and get a written out-the-door price.","https://www.craigslist.org/view/d/sacramento-2016-toyota-tundra-limited/c9YAtHZiE79JeDWccNgZZ4","4WD"],[2013,"Grade Double Cab","Elk Grove",18600,118314,1,1,"Sacramento","Listed clean","Rear-wheel drive. Check service history before stretching the budget.","https://www.cars.com/vehicledetail/8ad1cff3-679f-48e8-a20f-4c03e7764586/","2WD"]]}
+let leads=cached.rows, checked=cached.checked, fourOnly=false
+function acceptFeed(feed){
+ if(!/^\d{4}-\d{2}-\d{2}$/.test(feed.checked)||feed.checked<checked||!Array.isArray(feed.rows))throw Error('Invalid snapshot')
+ const clean=feed.rows.map(r=>{
+  if(!Array.isArray(r)||r.length!==12||![2004,2005,2006,2011,2012,2013,2016].includes(r[0])||![3,4,5,6].every(i=>Number.isFinite(r[i])&&r[i]>=0)||!['4WD','2WD','Unknown'].includes(r[11])||!/^https:\/\/(?:[a-z0-9-]+\.)?(?:craigslist\.org|cars\.com|carmax\.com|autotrader\.com)\//i.test(r[10]))throw Error('Invalid listing')
+  return r.map(v=>typeof v==='string'?v.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'):v)
+ })
+ leads=clean;checked=feed.checked
+ if(page===1)draw()
+}
+async function refresh(){
+ try{
+  const res=await fetch('./listings.json',{cache:'no-store'})
+  if(res.ok)acceptFeed(await res.json())
+ }catch{ /* Retain the dated snapshot during outages. */ }
+}
 const $=id=>document.getElementById(id)
 const dollars=n=>'$'+Math.round(n).toLocaleString('en-US')
 const defaults=['',50,15000,12000,4.75,1500,300,65]
@@ -68,7 +74,7 @@ const room=y=>y<2007?[41.6,37.5]:[42.5,34.7]
 function score([year,name,city,price,miles,dealer,detail,market,title]){
  return (market==='Wider Bay'?0:9)+(title==='Title unknown'?0:12)+detail*4-dealer*14-miles/5000-Math.max(0,price-cfg[2])/200+Math.min(5,Math.max(0,cfg[2]-price)/1000)
 }
-function ranked(){return leads.filter(([y,,,,,dealer,,region])=>(!area||area===region)&&(!owners||!dealer)&&(years<0||y>=ranges[years][0]&&y<=ranges[years][1])).sort((a,b)=>score(b)-score(a))}
+function ranked(){return leads.filter(r=>!fourOnly||r[11]==="4WD").filter(([y,,,,,dealer,,region])=>(!area||area===region)&&(!owners||!dealer)&&(years<0||y>=ranges[years][0]&&y<=ranges[years][1])).sort((a,b)=>Number(b[11]==="4WD")-Number(a[11]==="4WD")||score(b)-score(a))}
 function costs([,,,,,price,mpg,reserve]){
  const rows={'Depreciation':price*(1-cfg[7]/100),'Fuel':cfg[3]*5*cfg[4]/mpg,'Maintenance & repairs':reserve*5,'Insurance':cfg[5]*5,'Registration':cfg[6]*5}
  return [rows,Object.values(rows).reduce((a,b)=>a+b,0)]
@@ -77,17 +83,19 @@ function card(truck,i){
  const [year,end,trim,label,motor,price,mpg,reserve,why]=truck
  const [rows,total]=costs(truck)
  const [front,rear]=room(year)
- return `<details><summary><span class="num">0${i+1}</span><div class="grow"><small>${label}</small><h3>${yearText(truck)} ${trim} Double Cab</h3><div class="muted">${motor}L V8 · ${front}″ front · ${rear}″ rear</div></div><div class="price">${dollars(total/60)}<div class="muted">est. per month</div></div></summary>
+ return `<details><summary><span class="num">0${i+1}</span><div class="grow"><small>${label}</small><h3>${yearText(truck)} ${trim} Double Cab · 4WD</h3><div class="muted">${motor}L V8 · ${front}″ front · ${rear}″ rear</div></div><div class="price">${dollars(total/60)}<div class="muted">est. per month</div></div></summary>
  <div class="inner grid"><div><h3>What to look for</h3><p>${why}</p><button class="primary" onclick="findYears(${year<2007?0:year<2016?1:2})">See listings by year</button></div>
  <div><small>Five-year cost estimate</small><p>Example price ${dollars(price)} · ${mpg} mpg · ${cfg[7]}% resale</p>${Object.entries(rows).map(([k,v])=>'<div class="line">'+k+'<b>'+dollars(v)+'</b></div>').join('')}<div class="line"><b>Total</b><b>${dollars(total)}</b></div><p class="muted">Includes loss of value over five years. Excludes sales tax, financing and purchase fees.</p><button onclick="edit()">Edit assumptions</button></div></div></details>`
 }
 function links([a,b]){
  const [zip,radius]=cfg
  const q='?query=toyota%20tundra%20double%20cab&min_auto_year='+a+'&max_auto_year='+b
+ const driveQuery=fourOnly?'&auto_drivetrain=3':''
  const bay='https://sfbay.craigslist.org/search/'
  const urls={
- ...(zip?{['Near '+zip]:bay+'cta'+q+'&postal='+zip+'&search_distance='+radius}:{}),
- 'North Bay':bay+'nby/cta'+q,'San Francisco':bay+'sfc/cta'+q,'Sacramento':'https://sacramento.craigslist.org/search/cta'+q,
+ 'Craigslist 4×4':bay+'cta'+q+'&auto_drivetrain=3',
+ ...(zip?{['Near '+zip]:bay+'cta'+q+driveQuery+'&postal='+zip+'&search_distance='+radius}:{}),
+ 'North Bay':bay+'nby/cta'+q+driveQuery,'San Francisco':bay+'sfc/cta'+q+driveQuery,'Sacramento':'https://sacramento.craigslist.org/search/cta'+q+driveQuery,
  'Cars.com':'https://www.cars.com/shopping/results/?makes[]=toyota&models[]=toyota-tundra&year_min='+a+'&year_max='+b+(zip?'&zip='+zip+'&maximum_distance='+radius:''),
  'Autotrader':'https://www.autotrader.com/cars-for-sale/toyota/tundra?startYear='+a+'&endYear='+b+(zip?'&zip='+zip+'&searchRadius='+radius:''),
  'CarMax':'https://www.carmax.com/cars/toyota/tundra'+(zip?'?zip='+zip:'')}
@@ -96,11 +104,11 @@ function links([a,b]){
 function listings(){
  const list=ranked()
  return `<div class="row"><h2>Ranked listings · ${list.length}</h2><button onclick="edit()">${cfg[0]?'ZIP '+cfg[0]:'Set home ZIP'}</button></div>
- <p>Snapshots from December 27, 2026. Confirm availability, title and Double Cab layout with the seller. <a href="#search">Search current inventory ↓</a></p>
+ <p>4WD first · Last checked ${checked} (Pacific). Daily search scheduled around 7 a.m. Listings reflect seller claims. Confirm availability, title and Double Cab layout with the seller. <a href="#search">Search current inventory ↓</a></p>
  <div class="controls"><select aria-label="Year range" onchange="years=Number(this.value);draw()"><option value="-1">All years</option>${ranges.map((r,i)=>`<option value="${i}" ${years===i?'selected':''}>${yearText(r)}</option>`).join('')}</select>
  <select aria-label="Area" onchange="area=this.value;draw()">${['','North Bay','SF & Peninsula','Sacramento','Wider Bay'].map(a=>`<option value="${a}" ${area===a?'selected':''}>${a||'All areas'}</option>`).join('')}</select>
- <label class="check"><input type="checkbox" ${owners?'checked':''} onchange="owners=this.checked;draw()">Private only</label></div>
- ${list.map(([year,name,city,price,miles,dealer,detail,region,title,note,url],i)=>`<article class="box"><div class="row"><small>#${i+1} · ${city} · ${dealer?'Dealer':'Private'}</small><span class="badge ${price>cfg[2]?'stretch':''}">${price>cfg[2]?dollars(price-cfg[2])+' over target':'Within budget'}</span></div><h3>${year} ${name} · ${dollars(price)}</h3><b>${miles.toLocaleString('en-US')} miles</b> · ${title}<p>${note}</p><a class="action" target="_blank" rel="noreferrer" href="${url}">View on ${url.includes('craigslist')?'Craigslist':url.includes('autotrader')?'Autotrader':'Cars.com'} ↗</a></article>`).join('')||'<p>No saved listings match. Try a fresh search below.</p>'}
+ <label class="check"><input type="checkbox" ${fourOnly?'checked':''} onchange="fourOnly=this.checked;draw()">4WD only</label> <label class="check"><input type="checkbox" ${owners?'checked':''} onchange="owners=this.checked;draw()">Private only</label></div>
+ ${list.map(([year,name,city,price,miles,dealer,detail,region,title,note,url,drive],i)=>`<article class="box"><div class="row"><small>#${i+1} · ${city} · ${dealer?'Dealer':'Private'}</small><span class="badge ${price>cfg[2]?'stretch':''}">${price>cfg[2]?dollars(price-cfg[2])+' over target':'Within budget'}</span></div><h3>${year} ${name} · ${dollars(price)}</h3><span class="badge" style="${drive==='4WD'?'background:#174b40;color:white':''}">${drive==='Unknown'?'Verify drivetrain':drive}</span> <b>${miles.toLocaleString('en-US')} miles</b> · ${title}<p>${note}</p><a class="action" target="_blank" rel="noreferrer" href="${url}">View on ${url.includes('craigslist')?'Craigslist':url.includes('autotrader')?'Autotrader':url.includes('carmax')?'CarMax':'Cars.com'} ↗</a></article>`).join('')||'<p>No saved listings match. Try a fresh search below.</p>'}
  <div class="box" id="search"><h2>Fresh searches</h2><p>Craigslist regions first, then national marketplaces. Check year, distance and cab filters after opening, especially on CarMax. ZIP settings affect these links only.</p>${(years<0?ranges:[ranges[years]]).map(links).join('')}</div>`
 }
 const tasks=['Adjust the front seats for both adults before installing the child seat.','Check both manuals for allowed seating positions, recline, anchors and front-seat contact.','Install the actual child seat. Check for less than one inch of movement side to side and front to back at the belt path.','Have both adults try the passenger seat. Check knee room, safe posture and dashboard clearance.','Practice loading and buckling the child with the door only partly open.']
@@ -111,13 +119,13 @@ function fit(){
  <div class="box"><h3>At the test drive</h3>${tasks.map((task,i)=>`<label class="check"><input type="checkbox" ${checks[i]?'checked':''} onchange="checks[${i}]=this.checked;save('scoutTest',checks)">${task}</label>`).join('')}<button onclick="checks=[];save('scoutTest',checks);draw()">Reset for next truck</button> <a href="https://www.nhtsa.gov/vehicle-safety/car-seats-and-booster-seats">NHTSA guide ↗</a></div>`
 }
 function criteria(){return `<h2>What matters</h2><div class="box"><h3>Four doors and a safe fit</h3><p>Start with 2004–06 Double Cabs. Toyota introduced the Tundra Double Cab for 2004, so 2002–03 models fall outside the shortlist. Also consider 2011–13 and the 2016 Limited. Skip CrewMax and check overall length, including the bed, before buying.</p>
-<h3>How listings are ranked</h3><p>Each 5,000 miles costs a point. Reported clean titles earn 12. Private sellers get a 14-point advantage over dealers. Specific maintenance, ownership details and disclosed flaws earn up to 12 points. These are clues to investigate, never proof of honesty.</p>
+<h3>How listings are ranked</h3><p>Trucks explicitly advertised as 4WD or 4×4 rank ahead of 2WD and unconfirmed trucks. Within each group, each 5,000 miles costs a point. Reported clean titles earn 12. Private sellers get a 14-point advantage over dealers. Specific maintenance, ownership details and disclosed flaws earn up to 12 points. These are clues to investigate, never proof of honesty.</p>
 <p>North Bay, San Francisco and Sacramento get nine points over wider Bay Area backups. Each $200 over ${dollars(cfg[2])} costs one point. Savings earn one per $1,000 up to five. No hard mileage cutoff.</p>
 <h3>Before paying</h3><p>Review title and VIN together, confirm service history and arrange an independent inspection for frame rust, leaks, suspension wear and damage. Check <a href="https://www.nhtsa.gov/recalls">open recalls</a>. Keep money aside for overdue work.</p>
 <button onclick="edit()">Adjust budget and costs</button></div>`}
 function draw(){
  tabs.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===page)))
- $('intro').textContent='Double Cabs around '+dollars(cfg[2])+'. Low miles, a clean title and room for the car seat.'
+ $('intro').textContent='4WD Double Cabs around '+dollars(cfg[2])+'. Low miles, a clean title and room for the car seat.'
  $('view').innerHTML=[()=>'<h2>Our top five</h2><p>Expand a pick for inspection tips and five-year costs. Monthly estimates use illustrative prices, fuel economy and repair reserves.</p>'+picks.map(card).join(''),listings,fit,criteria][page]()
 }
 function go(i){page=i;draw();document.querySelector('nav').scrollIntoView()}
@@ -139,4 +147,7 @@ $('form').onsubmit=e=>{
  $('view').querySelectorAll('details').forEach((el,i)=>el.open=opened[i])
 }
 draw()
+refresh()
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()})
+setInterval(refresh,3600000)
 </script></body></html>
