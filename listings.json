@@ -1,47 +1,33 @@
 {
-  "checked": "2026-12-29",
+  "checked": "2026-12-30",
   "rows": [
     [
       2006,
-      "Limited Double Cab",
+      "Double Cab",
       "Elk Grove",
-      9500,
+      8999,
       144185,
       0,
       3,
       "Sacramento",
       "Listed clean",
-      "Owner reports new front tires, battery and lower ball joints and discloses a passenger-side scrape. Inspect the damage and request timing belt records.",
+      "Headline says SR5, vehicle field says Limited. Verify trim. Owner reports new ball joints and a passenger-side scrape.",
       "https://www.craigslist.org/view/d/elk-grove-2006-toyota-tundra-v8/1YoEBtuqUhhpjWi4EJ3TNz",
       "2WD"
     ],
     [
       2006,
-      "Limited 2WD",
+      "Limited Double Cab",
       "Campbell",
-      12800,
+      12400,
       105000,
       0,
       1,
       "Wider Bay",
       "Listed clean",
       "VIN listed and smog reportedly done. Confirm Double Cab and timing belt service.",
-      "https://www.craigslist.org/view/d/campbell-2006-toyota-tundra-limited/dA5ZBQbj3UNfJqwBAi4tgR",
+      "https://www.craigslist.org/view/d/campbell-2006-toyota-tundra-limited/piBZow48q2NwkaTAcHEjKU",
       "2WD"
-    ],
-    [
-      2004,
-      "Limited 4WD",
-      "Cupertino",
-      12500,
-      170000,
-      0,
-      3,
-      "Wider Bay",
-      "Listed clean",
-      "Owner reports oil changes every 5k and timing belt and pump at 120k. Confirm cab and receipts.",
-      "https://www.craigslist.org/view/d/cupertino-2004-toyota-tundra-limited/rXCk2W9iNrzd1dSDFN9odA",
-      "4WD"
     ],
     [
       2006,
@@ -101,7 +87,7 @@
     ],
     [
       2013,
-      "SR5",
+      "SR5 Double Cab",
       "Union City",
       19700,
       64900,
@@ -114,24 +100,10 @@
       "4WD"
     ],
     [
-      2016,
-      "Limited",
-      "Cloverdale",
-      18000,
-      190000,
-      0,
-      0,
-      "North Bay",
-      "Listed clean",
-      "White with tan leather. Ad lists both drivetrains. Confirm the cab and request a photo of the 4WD selector and VIN.",
-      "https://www.craigslist.org/view/d/cloverdale-2016-toyota-tundra-truck/hV3APGvGjrhcsaTPyEftv9",
-      "Unknown"
-    ],
-    [
       2011,
       "Limited Double Cab",
       "Sacramento",
-      13900,
+      13768,
       185548,
       1,
       0,
@@ -167,6 +139,48 @@
       "Listed clean",
       "Rear-wheel drive. Check service history before stretching the budget.",
       "https://www.cars.com/vehicledetail/8ad1cff3-679f-48e8-a20f-4c03e7764586/",
+      "2WD"
+    ],
+    [
+      2012,
+      "SR5 Double Cab",
+      "San Jose",
+      11700,
+      143209,
+      0,
+      1,
+      "Wider Bay",
+      "Listed clean",
+      "Owner lists a 4.6L V8, 6.5-foot bed and passed smog. Ask for service records and a cold start.",
+      "https://www.craigslist.org/view/d/san-jose-2012-toyota-tundra-double-cab/upF8TddLjnvjy9XyKK44w9",
+      "4WD"
+    ],
+    [
+      2006,
+      "SR5 Double Cab",
+      "Sacramento",
+      11995,
+      179227,
+      1,
+      0,
+      "Sacramento",
+      "Listed clean",
+      "Dealer lists a 6.5-foot bed. Confirm drivetrain and timing belt history.",
+      "https://www.craigslist.org/view/d/sacramento-2006-toyota-tundra-double/8RUdA73xsyfkXfLwopdh6j",
+      "Unknown"
+    ],
+    [
+      2013,
+      "Double Cab",
+      "Fair Oaks",
+      15900,
+      120000,
+      1,
+      1,
+      "Sacramento",
+      "Listed clean",
+      "Dealer describes a one-owner 4.6L V8 with 6.5-foot bed. Ask for the full price including fees.",
+      "https://www.craigslist.org/view/d/fair-oaks-2013-toyota-tundra-double-cab/sE4wdXpUhAwLLU1t26wkMT",
       "2WD"
     ]
   ]
