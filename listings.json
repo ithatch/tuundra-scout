@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-30",
+  "checked": "2026-12-31",
   "rows": [
     [
       2006,
@@ -33,7 +33,7 @@
       2006,
       "Limited Double Cab",
       "Burlingame",
-      13788,
+      13688,
       113000,
       1,
       0,
@@ -70,34 +70,6 @@
       "Verify the VIN, cab and dealer fees before visiting.",
       "https://www.craigslist.org/view/d/san-jose-2013-toyota-tundra-double-cab/mELThAf18RG3WKx3rtRXGQ",
       "2WD"
-    ],
-    [
-      2013,
-      "SR5 Double Cab",
-      "Santa Clara",
-      16600,
-      109000,
-      0,
-      3,
-      "Wider Bay",
-      "Listed clean",
-      "Owner describes camping use, regular maintenance and a CARFAX available on request. Check service receipts.",
-      "https://www.craigslist.org/view/d/santa-clara-2013-toyota-tundra-4x4-v8/nk2Wd29wUcQbzCQTXQduJS",
-      "4WD"
-    ],
-    [
-      2013,
-      "SR5 Double Cab",
-      "Union City",
-      19700,
-      64900,
-      0,
-      2,
-      "Wider Bay",
-      "Listed clean",
-      "Original owner reports current service and passed smog. Verify cab and low mileage.",
-      "https://www.craigslist.org/view/d/union-city-2013-toyota-tundra-4x4-sr5/vMdv6rDWkAuogtkWNLKsTn",
-      "4WD"
     ],
     [
       2011,
@@ -181,6 +153,20 @@
       "Listed clean",
       "Dealer describes a one-owner 4.6L V8 with 6.5-foot bed. Ask for the full price including fees.",
       "https://www.craigslist.org/view/d/fair-oaks-2013-toyota-tundra-double-cab/sE4wdXpUhAwLLU1t26wkMT",
+      "2WD"
+    ],
+    [
+      2006,
+      "SR5 Double Cab",
+      "Sacramento",
+      14448,
+      135380,
+      1,
+      1,
+      "Sacramento",
+      "AutoCheck reported clean",
+      "Multiple owners and no reported damage in the history summary. Ask for timing belt and water pump records.",
+      "https://www.cars.com/vehicledetail/62a7c309-5de6-4274-ae5f-ee4df034c73b/",
       "2WD"
     ]
   ]
